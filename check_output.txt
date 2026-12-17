@@ -1,0 +1,20 @@
+Local checks only. No platform verifier.
+
+$ python3 -B certificate.py witness.json
+witness orbits [((0, 0), (1, 2), (3, 5)), ((0, 0), (1, 2), (4, 3)), ((0, 0), (1, 2), (4, 6))]
+classes 117 size histogram [(1, 96), (2, 9), (3, 1)]
+all candidate grids bounded by three; equal full site lists for the witness
+
+$ python3 -B independent.py
+matched 117 classes in 106 groups by full partition comparison
+primitive unordered grid triples 85212 basis isometries 12
+single-site variants rejected 77 allowed third-vertex swap (6,5)
+
+$ python3 -B stress.py
+2 sites; 1888 tests; {'line first': 32, 'line plus row': 6, 'row first': 176, 'tied minimum': 176, 'visible shortest': 1498}
+3 sites; 12390 tests; {'line first': 14, 'line plus row': 14, 'row first': 721, 'tied minimum': 1155, 'visible shortest': 10486}
+
+$ python3 -B controls.py
+10 malformed or false examples rejected
+line/row false match through three peaks, separates at (Fraction(1024, 39), 8) (Fraction(52, 3), 3)
+both diagonals dark 6 whole triangular second shell dark 6
